@@ -1,0 +1,41 @@
+1. What is a variable in JavaScript?
+
+Ans: A variable is like a container used for saving data in javascript
+
+2. List the three ways to declare variables in JavaScript.
+
+Ans: var, let and const
+
+3. Explain the difference between let and const.
+
+Ans: 
+
+4. Mention the seven primitive datatypes in JavaScript.
+
+Ans: string, number, boolean, null, undefined, Symbol and array
+
+5. What datatype is assigned to the value: true?
+
+Ans: boolean
+
+6. What datatype is a JavaScript array?
+
+Ans: non-primitive datatype
+
+7. Give one example of a string in JavaScript.
+
+Ans: "Marcus"
+
+8. Give one example of a number in JavaScript.
+
+Ans: 1000000
+
+9. What will be the output of this expression?
+
+typeof "123"
+
+Ans: string
+
+10. Explain the difference between null and undefined
+
+Ans: undefined is a variable that as not being assigned a value while null is empty

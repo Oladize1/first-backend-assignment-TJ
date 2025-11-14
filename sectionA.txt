@@ -1,0 +1,50 @@
+SECTION A
+1.What is backend development and how is it different from frontend development?
+
+Ans: backend development is the type that deals with the server side of a web application which entails databases, security and everything behind the scene in a web application, while frontend is the visually appealing side of a web application which user see
+
+2.Mention three backend programming languages.
+
+Ans: javascript, python and java 
+
+3.What is a server? Explain its role in backend development.
+
+Ans: A server is like the main work of backend development, it is like the link between a frontend and database
+
+4. Define an API and explain its purpose.
+
+Ans: An API is an acronym that stand for Application Programming Interface, it is the way a server send data to the frontend 
+
+5. What is a database and why is it important in backend systems?
+
+Ans: A database is like a container where user datas or information are stored. It is important in backend systems because users using web apps need to be stored for easy access next time they tried to access the web app
+
+6. List two differences between SQL and NoSQL databases.
+
+Ans: i. SQL database is a relational database while NoSQL is no-relational database
+     ii. NoSQL stores data through collections and SQL stores data in tables with rows and columns
+
+7. What is a backend framework? Mention one example.
+
+Ans: A backend framework is like a library built on top of a programming language to make that particular language easier to use. Express.js
+
+8. Explain what HTTP is and why it is important.
+
+Ans: an HTTP is an acronymn that stands for HyperText Transfer Protocol. It is important because that is the way the frontend send request to the server
+
+9. Mention two responsibilities of a backend developer
+
+Ans: i.Creating server
+     ii.Ensuring security of the server
+
+10. What does CRUD stand for? Explain each word.
+
+Ans: CRUD is an acronym that stand for Create Read Update and Delete. Create mean to create and store data in the database, Read means to get from the database, Update means to edit an existing data in the database and Delete meand to remove data from the database
+
+11. What is authentication and why is it important for backend applications?
+
+Ans: authentication is a situation where a backend developer is checking for validity of a user who is trying to access a web app. it is important so as to keep hacker from stealing user data from our web app
+
+12. What is the difference between a GET request and a POST request?
+
+Ans: A GET request is a request sent ot get data from the database while a POST request is a request sent to create a new data in the database
